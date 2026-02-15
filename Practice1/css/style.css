@@ -1,0 +1,102 @@
+@charset "UTF-8";
+body {
+  font-family: "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 350px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+.product-card--sale::before {
+  content: "SALE";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e74c3c;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 1;
+}
+.product-card__image {
+  margin-bottom: 15px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.product-card__image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.product-card__image img:hover {
+  transform: scale(1.1);
+}
+.product-card__title {
+  font-size: clamp(18px, 18.5vwpx, 24px);
+  color: #333333;
+  margin: 0 0 10px 0;
+  font-weight: bold;
+  line-height: 1.3;
+}
+.product-card__description {
+  font-size: clamp(14px, 14.5vwpx, 16px);
+  color: rgb(127.5, 127.5, 127.5);
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+.product-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+.product-card__price {
+  font-size: clamp(20px, 20.5vwpx, 26px);
+  color: #3498db;
+  font-weight: bold;
+}
+.product-card__price::after {
+  content: " ₽";
+}
+.product-card__button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.product-card__button:hover {
+  background: rgb(33.1380753138, 125.1882845188, 186.8619246862);
+}
+.product-card__button:active {
+  transform: scale(0.95);
+}
+.product-card__button:focus {
+  outline: 2px solid #2ecc71;
+  outline-offset: 2px;
+}
+
+/*# sourceMappingURL=style.css.map */

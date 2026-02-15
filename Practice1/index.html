@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+    <!-- Подключаем скомпилированный CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 
+        Используем БЭМ-методологию для именования классов:
+        - Блок: product-card
+        - Элемент: product-card__title
+        - Модификатор: product-card--sale
+    -->
+    <div class="product-card product-card--sale">
+        <!-- Фотография товара -->
+        <div class="product-card__image">
+            <!-- 
+                Совет: скачайте любое изображение товара 
+                например с unsplash.com или используйте placeholder 
+            -->
+            <img src="images/speed.jpg" alt="Смартфон">
+        </div>
+        
+        <!-- Название товара -->
+        <h3 class="product-card__title">Личный негр</h3>
+        
+        <!-- Описание товара -->
+        <p class="product-card__description">
+            Крутой бомбовый негр который открывает рот
+        </p>
+        
+        <!-- Цена и кнопка (для красоты) -->
+        <div class="product-card__footer">
+            <span class="product-card__price">49 990 ₽</span>
+            <button class="product-card__button">В корзину</button>
+        </div>
+    </div>
+</body>
+</html>
